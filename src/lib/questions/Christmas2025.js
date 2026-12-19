@@ -1,4 +1,5 @@
 // Mini Merry Melodies
+import mmmBC from "$lib/audio/Christmas2025/Mini_Blue_Christmas.mp3";
 import mmmDDD from "$lib/audio/Christmas2025/Mini_Dreidel.mp3";
 import mmmFN from "$lib/audio/Christmas2025/Mini_Feliz_Navidad.mp3";
 import mmmYaMOMG from "$lib/audio/Christmas2025/Mini_Grinch.mp3";
@@ -7,6 +8,12 @@ import mmmMWT from "$lib/audio/Christmas2025/Mini_Most_Wonderful_Time.mp3";
 import mmmNQACT from "$lib/audio/Christmas2025/Mini_Not_Quite_Almost_Christmas_Time.mp3";
 import "$lib/typeDefs";
 
+/////////////////////////////
+//                         //
+//                         //
+//                         //
+/////////////////////////////
+
 /** @type {string[]} */
 export const christmas2025Topics = [
     // FRIENDS ONLY
@@ -14,7 +21,8 @@ export const christmas2025Topics = [
     // "Festive Fuzzballs", // Silhouettes of our cats in christmas attire
     // "Tanya, why?", // I give you a Tanya Christmas quote and you need give the general context for why she said it.
     // EVERYONE ELSE!
-    "Who Roasts the Beast", // I give you a Holiday food, you give me its country of origin. The title is a great pun because THE WHOs roast the beast.
+    "Stocking Stumpers",
+    // "Who Roasts the Beast", // I give you a Holiday food, you give me its country of origin. The title is a great pun because THE WHOs roast the beast.
     "Holiday Cameo", // Movies that have a Christmas scene but aren't Christmas movies
     "Christmas in Review", // I give you a review of a Christmas movie or episode, you guess the movie.
     "Sketchy Christmas Songs", // I draw Christmas song lyrics with my left hand.  You guess the lyrics!
@@ -207,98 +215,162 @@ export const christmas2025Cards = [
     //         imageSrc: "https://i.imgur.com/GIiXWmD.png",
     //     },
     // },
-    /////////////////////////
-    // #endregion          //
-    // #region Roast Beast //
-    /////////////////////////
+    ///////////////////////////////
+    // #endregion                //
+    // #region Stocking Stumpers //
+    ///////////////////////////////
     {
         questionProps: {
-            headerText: "Where is Feuerzangenbowle from?",
+            headerText: "Solve the Riddle",
             bodyText:
-                "Feuerzangenbowle is a traditional holiday drink, a flaming punch made from" +
-                " mulled wine with a rum-soaked sugarloaf set on fire and dripping caramelized" +
-                " sugar into the spiced red wine below. ",
-            imageSrc:
-                "https://www.thefooddictator.com/wp-content/uploads/2019/12/Feuerzangenbowle.jpg",
-        },
+                "In collars, ribbons, and skirts I dress. While standing still, I make a mess. I've a hat akin to specks in the sky. I'll add a twinkle to your eye.",
+        }, //I feed myself 'till the holiday season. Then I'm headed inside for a festive reason.
         answerProps: {
-            headerText: "Germany",
-            bodyText:
-                'The name translates to "fire-tongs punch,"' +
-                " referring to the tongs used to hold the sugarloaf over the bowl.",
-            videoSrc:
-                "https://www.youtube.com/embed/32vXvV6t4w8?si=HD7thxjLhnOmyILq",
+            headerText: "A Christmas Fir",
+            imageSrc:
+                "https://assets.wfcdn.com/im/43772517/resize-h755-w755%5Ecompr-r85/2589/258926631/Artificial+Christmas+Tree+with+LED+Lights%2C+Ornament+Balls%2C+Tree+Top+Star%2C+Tree+Skirt+Set.jpg",
         },
     },
     {
         questionProps: {
-            headerText: "Where is eating KFC on Christmas a tradition?",
+            headerText: "Solve the Riddle",
             bodyText:
-                ' In 1974, "Kentucky for Christmas" filled a void for a festive, convenient' +
-                " holiday meal in this country; especially since turkey wasn't traditional" +
-                " and ovens were rare, making fried chicken a perfect substitute.",
-            imageSrc:
-                "https://i0.wp.com/www.resilientworker.net/wp-content/uploads/2020/08/SantaColonel-2.jpg?fit=1074%2C1733&ssl=1",
+                "Move me and I become the devil. I operate on a world wide level. My mantra, I recite in threes. Beware, I have my eye on thee.",
         },
         answerProps: {
-            headerText: "Japan",
-            bodyText:
-                "Its rapid adoption led to the nationwide tradition of" +
-                " pre-ordering special Christmas buckets, complete with cake and" +
-                " shrimp, over a month in advance each holiday season.",
-            videoSrc:
-                "https://www.youtube.com/embed/KyYkQDO7v3A?si=mOoOdVdRxn6X0SCd",
+            headerText: "Santa",
+            imageSrc:
+                "https://parade.com/.image/w_3840,q_auto:good,c_limit/MTkwNTgxMDYyNDUyNTIwODI4/santa-facts-jpg.jpg?arena_f_auto",
         },
     },
     {
         questionProps: {
-            headerText: "Where is Pozole from?",
+            headerText: "Solve the Riddle",
             bodyText:
-                "Pozole is a traditional, hearty soup or stew made with hominy and meat (typically pork or chicken).",
-            imageSrc:
-                "https://hips.hearstapps.com/hmg-prod/images/pozole-index-655b86b9eeb3f.jpg?crop=0.889xw:1.00xh;0.0561xw,0",
+                "Rarely by skill this thing is wrought, as, most often, it is bought. Sometimes a cube. Sometimes with a knot. Forever a secret this is not.",
         },
         answerProps: {
-            headerText: "Mexico",
+            headerText: "A present",
             imageSrc:
-                "https://static.vecteezy.com/system/resources/previews/016/453/283/non_2x/mexican-traditional-food-pozole-illustration-in-hand-drawn-style-vector.jpg",
+                "https://media.istockphoto.com/id/1356160396/photo/group-of-different-christmas-gift-boxes-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=B6_-qOiVisWF0akpfi0CuSjHkXNKaJlxd3KIhKCwzeU=",
         },
     },
     {
         questionProps: {
-            headerText: "Where is Sufganiyah from?",
+            headerText: "Solve the Riddle",
             bodyText:
-                "Sufganiyah is a round, deep-fried, jelly-filled doughnut." +
-                " These pillowy desserts are made from a yeasted dough, fried in oil, injected with jam" +
-                " (traditionally raspberry) and dusted with powdered sugar. ",
-            imageSrc:
-                "https://www.onceuponachef.com/images/2018/11/Sufganiyot.jpg",
+                "“There is no armor I can't crack!” is this warrior's dictum. You prep a target from the sack, gifting its next victim. The more its fed, the more you feast: Kernels, not of wisdom",
         },
         answerProps: {
-            headerText: "Israel",
-            bodyText:
-                "The oil used to fry the dough symbolizes the miracle of the oil",
+            headerText: "A Nutcracker",
             imageSrc:
-                "https://www.shutterstock.com/shutterstock/photos/2381806665/display_1500/stock-photo-experience-hanukkah-s-beauty-with-top-view-vertical-image-of-sufganiyot-utensils-star-of-david-2381806665.jpg",
+                "https://media0.giphy.com/media/M6IEvYZGDQs1sPEBnV/200w.gif?cid=6c09b952c4eouqxh3x93opac9hl1d9v2zn0czb8afjqo9o78&ep=v1_gifs_search&rid=200w.gif&ct=g",
         },
     },
     {
         questionProps: {
-            headerText: "Where are Kulkuls from?",
+            headerText: "Solve the Riddle",
             bodyText:
-                "Kulkuls (also known as kalkals, kidyo, or kormolas) are a traditional," +
-                " deep-fried Christmas-time sweet. These are small, bite-sized pieces of" +
-                " sweetened dough, shaped into curls or shells and often coated in a sugar glaze.",
-            imageSrc:
-                "https://food-dee-dum.com/wp-content/uploads/2014/12/Food-Dee-Dum-Kulkuls-Recipe-26.jpg",
+                "Often used for art and eating; but on its own it's something fleeting. It falls for miles without breaks. Pack it tight, a weapon it makes. If its quick march continues steadily, then take heed, for it is deadly.",
         },
         answerProps: {
-            headerText: "India",
-            videoSrc:
-                "https://www.youtube.com/embed/Zdu0eOhV09Y?si=X6JHcZcqgu9Nfv-R",
-            isMuted: true,
+            headerText: "Snow",
+            imageSrc:
+                "https://www.sltrib.com/resizer/COf2BSjajW8LKnB8wkyb7qnzWFA=/arc-anglerfish-arc2-prod-sltrib/public/W4MIEOALEZFIFMY6Y5K2CLSEUA.JPG",
         },
     },
+    // /////////////////////////
+    // // #endregion          //
+    // // #region Roast Beast //
+    // /////////////////////////
+    // {
+    //     questionProps: {
+    //         headerText: "Where is Feuerzangenbowle from?",
+    //         bodyText:
+    //             "Feuerzangenbowle is a traditional holiday drink, a flaming punch made from" +
+    //             " mulled wine with a rum-soaked sugarloaf set on fire and dripping caramelized" +
+    //             " sugar into the spiced red wine below. ",
+    //         imageSrc:
+    //             "https://www.thefooddictator.com/wp-content/uploads/2019/12/Feuerzangenbowle.jpg",
+    //     },
+    //     answerProps: {
+    //         headerText: "Germany",
+    //         bodyText:
+    //             'The name translates to "fire-tongs punch,"' +
+    //             " referring to the tongs used to hold the sugarloaf over the bowl.",
+    //         videoSrc:
+    //             "https://www.youtube.com/embed/32vXvV6t4w8?si=HD7thxjLhnOmyILq",
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Where is eating KFC on Christmas a tradition?",
+    //         bodyText:
+    //             ' In 1974, "Kentucky for Christmas" filled a void for a festive, convenient' +
+    //             " holiday meal in this country; especially since turkey wasn't traditional" +
+    //             " and ovens were rare, making fried chicken a perfect substitute.",
+    //         imageSrc:
+    //             "https://i0.wp.com/www.resilientworker.net/wp-content/uploads/2020/08/SantaColonel-2.jpg?fit=1074%2C1733&ssl=1",
+    //     },
+    //     answerProps: {
+    //         headerText: "Japan",
+    //         bodyText:
+    //             "Its rapid adoption led to the nationwide tradition of" +
+    //             " pre-ordering special Christmas buckets, complete with cake and" +
+    //             " shrimp, over a month in advance each holiday season.",
+    //         videoSrc:
+    //             "https://www.youtube.com/embed/KyYkQDO7v3A?si=mOoOdVdRxn6X0SCd",
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Where is Pozole from?",
+    //         bodyText:
+    //             "Pozole is a traditional, hearty soup or stew made with hominy and meat (typically pork or chicken).",
+    //         imageSrc:
+    //             "https://hips.hearstapps.com/hmg-prod/images/pozole-index-655b86b9eeb3f.jpg?crop=0.889xw:1.00xh;0.0561xw,0",
+    //     },
+    //     answerProps: {
+    //         headerText: "Mexico",
+    //         imageSrc:
+    //             "https://static.vecteezy.com/system/resources/previews/016/453/283/non_2x/mexican-traditional-food-pozole-illustration-in-hand-drawn-style-vector.jpg",
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Where is Sufganiyah from?",
+    //         bodyText:
+    //             "Sufganiyah is a round, deep-fried, jelly-filled doughnut." +
+    //             " These pillowy desserts are made from a yeasted dough, fried in oil, injected with jam" +
+    //             " (traditionally raspberry) and dusted with powdered sugar. ",
+    //         imageSrc:
+    //             "https://www.onceuponachef.com/images/2018/11/Sufganiyot.jpg",
+    //     },
+    //     answerProps: {
+    //         headerText: "Israel",
+    //         bodyText:
+    //             "The oil used to fry the dough symbolizes the miracle of the oil",
+    //         imageSrc:
+    //             "https://www.shutterstock.com/shutterstock/photos/2381806665/display_1500/stock-photo-experience-hanukkah-s-beauty-with-top-view-vertical-image-of-sufganiyot-utensils-star-of-david-2381806665.jpg",
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Where are Kulkuls from?",
+    //         bodyText:
+    //             "Kulkuls (also known as kalkals, kidyo, or kormolas) are a traditional," +
+    //             " deep-fried Christmas-time sweet. These are small, bite-sized pieces of" +
+    //             " sweetened dough, shaped into curls or shells and often coated in a sugar glaze.",
+    //         imageSrc:
+    //             "https://food-dee-dum.com/wp-content/uploads/2014/12/Food-Dee-Dum-Kulkuls-Recipe-26.jpg",
+    //     },
+    //     answerProps: {
+    //         headerText: "India",
+    //         videoSrc:
+    //             "https://www.youtube.com/embed/Zdu0eOhV09Y?si=X6JHcZcqgu9Nfv-R",
+    //         isMuted: true,
+    //     },
+    // },
     ///////////////////////////
     // #endregion            //
     // #region Holiday Cameo //
@@ -419,6 +491,16 @@ export const christmas2025Cards = [
     {
         questionProps: {
             headerText: "What movie are they reviewing?",
+            imageSrc: "https://i.imgur.com/JHS0XD2.png",
+        },
+        answerProps: {
+            headerText: "National Lampoon's Christmas Vacation",
+            imageSrc: "https://i.imgur.com/6tXp9fx.jpeg",
+        },
+    },
+    {
+        questionProps: {
+            headerText: "What movie are they reviewing?",
             imageSrc: "https://i.imgur.com/aVyD2Ob.png",
         },
         answerProps: {
@@ -436,18 +518,18 @@ export const christmas2025Cards = [
             imageSrc: "https://i.imgur.com/YfMRjQi.png",
         },
     },
-    {
-        questionProps: {
-            headerText: "What movie are they reviewing?",
-            imageSrc: "https://i.imgur.com/clZbNbL.png",
-        },
-        answerProps: {
-            headerText: "A Christmas Prince",
-            videoSrc:
-                "https://www.youtube.com/embed/BsHT1fYouYU?si=wrU6SCbZ8Bzevlvw",
-            startTime: 43,
-        },
-    },
+    // {
+    //     questionProps: {
+    //         headerText: "What movie are they reviewing?",
+    //         imageSrc: "https://i.imgur.com/clZbNbL.png",
+    //     },
+    //     answerProps: {
+    //         headerText: "A Christmas Prince",
+    //         videoSrc:
+    //             "https://www.youtube.com/embed/BsHT1fYouYU?si=wrU6SCbZ8Bzevlvw",
+    //         startTime: 43,
+    //     },
+    // },
     /////////////////////////////////////
     // #endregion                      //
     // #region Sketchy Christmas Songs //
@@ -466,14 +548,14 @@ export const christmas2025Cards = [
     {
         questionProps: {
             headerText: "Name The Lyrics",
-            //imageSrc: "https://i.imgur.com/7MXuz5N.png",
             imageSrc: "https://i.imgur.com/xrTYH0Q.png",
+            //imageSrc: "https://i.imgur.com/7MXuz5N.png", // Friend Version
         },
         answerProps: {
             headerText: "Hark! The Herald Angels Sing",
             bodyText: "Hark! The Harold Angels Sing",
-            //imageSrc: "https://i.imgur.com/7MXuz5N.png",
             imageSrc: "https://i.imgur.com/xrTYH0Q.png",
+            // imageSrc: "https://i.imgur.com/7MXuz5N.png", // Friend Version
         },
     },
     {
@@ -576,7 +658,7 @@ export const christmas2025Cards = [
             imageSrc: "https://i.imgur.com/kvVHoZl.png",
         },
         answerProps: {
-            headerText: "The Yeti",
+            headerText: "Bumble the Abominable Snowman",
             imageSrc:
                 "https://i.pinimg.com/736x/25/2d/f2/252df2f12502b00aecc9a5b2cb56de50.jpg",
         },
@@ -595,7 +677,7 @@ export const christmas2025Cards = [
             bodyText: "Andy Williams",
             videoSrc:
                 "https://www.youtube.com/embed/AN_R4pR1hck?si=PWAMBGJg3BR1PUwb",
-            startTime: 88,
+            startTime: 7,
         },
     },
     {
@@ -608,7 +690,7 @@ export const christmas2025Cards = [
             bodyText: "Albert Hague",
             videoSrc:
                 "https://www.youtube.com/embed/3Hj3U18FHgQ?si=_12XmPUXQHveHeqZ",
-            startTime: 27,
+            startTime: 5,
         },
     },
     {
@@ -627,16 +709,29 @@ export const christmas2025Cards = [
     {
         questionProps: {
             headerText: "Name that tune!",
-            audioSrc: mmmDDD,
+            audioSrc: mmmBC,
         },
         answerProps: {
-            headerText: "Dreidel, Dreidel, Dreidel",
-            bodyText: "Mikhl Gelbart",
+            headerText: "Blue Christmas",
+            bodyText: "Elvis Presley",
             videoSrc:
-                "https://www.youtube.com/embed/26GnFJm04AE?si=MObc_S_BYnFtIKA_",
-            startTime: 5,
+                "https://www.youtube.com/embed/B6WnnZRSKYs?si=C9blf3N7wbo9na__",
+            startTime: 2,
         },
     },
+    // {
+    //     questionProps: {
+    //         headerText: "Name that tune!",
+    //         audioSrc: mmmDDD,
+    //     },
+    //     answerProps: {
+    //         headerText: "Dreidel, Dreidel, Dreidel",
+    //         bodyText: "Mikhl Gelbart",
+    //         videoSrc:
+    //             "https://www.youtube.com/embed/26GnFJm04AE?si=MObc_S_BYnFtIKA_",
+    //         startTime: 5,
+    //     },
+    // },
     {
         questionProps: {
             headerText: "Name that tune!",
@@ -647,7 +742,7 @@ export const christmas2025Cards = [
             bodyText: "The Beach Boys",
             videoSrc:
                 "https://www.youtube.com/embed/xp9rK8FmYog?si=eOkAzae3BHVzFfM_",
-            startTime: 59,
+            startTime: 52,
         },
     },
     // {

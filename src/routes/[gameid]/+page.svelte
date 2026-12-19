@@ -19,14 +19,18 @@
         christmas2025Cards,
         christmas2025Topics,
     } from "$lib/questions/Christmas2025";
+    import {
+        christmas2026Cards,
+        christmas2026Topics,
+    } from "$lib/questions/Christmas2026";
     // Themes
     import winterTheme from "$lib/themes/winter/config";
     // State
     import { ansiR, dailyDoubleIndex, mT, players, socket } from "$lib/store";
     // #endregion
     // #region SETTINGS
-    const currentTopic = christmas2025Topics;
-    const currentCards = christmas2025Cards;
+    const currentTopic = christmas2026Topics;
+    const currentCards = christmas2026Cards;
     const theme = winterTheme;
     // #endregion
 
