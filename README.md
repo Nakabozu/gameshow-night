@@ -23,6 +23,10 @@ To add new questions, do the following:
 
 ## Hosting Guide
 
+Use Node.js 26 (the version in `.nvmrc`). Keep `PUBLIC_SOCKET_SERVER` and `PUBLIC_SOCKET_PORT` configured in `.env` for your Socket.IO server. From the project folder, run `npm install` before starting the app for the first time.
+
+For Vercel, set the same two public variables in the project settings before deploying. `package.json` selects Node.js 26.x, and SvelteKit automatically uses the Vercel adapter when building on Vercel.
+
 If you're the host, simply open a terminal/console and type `npm run dev` and press enter. Click the link that has `localhost` in it when it appears. The game should load in your browser from there!
 **_BE WARNED_**
 All data is transient!!!! If you refresh the page, scores are reset to 0. I may add a cookie system to fix this in the future.
