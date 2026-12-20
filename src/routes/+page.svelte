@@ -20,7 +20,7 @@
 </script>
 
 <section>
-    <h1>Game Show Night: Christmas 2025</h1>
+    <h1>Game Show Night: Christmas 2026</h1>
     Enjoy some custom trivia questions.
     <article>
         <h2>Instructions</h2>

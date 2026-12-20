@@ -1,10 +1,14 @@
-// Mini Merry Melodies
 import rCDBL from "$lib/audio/Christmas2026/Reverse Christmas Done Be Late.wav";
+import sCDBL from "$lib/audio/Christmas2026/sloraC_Christmas_Dont_Be_Late.wav";
 import rDYWBAS from "$lib/audio/Christmas2026/Reverse Do you wanna build a snowman.wav";
+import sDYWBAS from "$lib/audio/Christmas2026/sloraC_Want_build_snowman.wav";
 import rIHABC from "$lib/audio/Christmas2026/Reverse Ill have a blue christmas.wav";
+import sIHABC from "$lib/audio/Christmas2026/sloraC_Blue_Christmas.wav";
 import rKK from "$lib/audio/Christmas2026/Reverse Kad Katan.wav";
 import rSCICTT from "$lib/audio/Christmas2026/Reverse Santa Clause is Coming to Town.wav";
+import sSCICTT from "$lib/audio/Christmas2026/sloraC_Santa_Coming_To_Town.wav";
 import rWWYAMC from "$lib/audio/Christmas2026/Reverse We wish you a merry christmas.wav";
+import sWWYAMC from "$lib/audio/Christmas2026/sloraC_Wish_you_Merry_Christmas.wav";
 
 import iwD from "$lib/images/Christmas2026/I_want_Dan.png";
 import iwT from "$lib/images/Christmas2026/I_want_Tanya.png";
@@ -29,85 +33,132 @@ import ddShriveledSanta from "$lib/images/Christmas2026/DD_Shriveled_Santa.png";
 import ddBabyToe from "$lib/images/Christmas2026/DD_Baby_Toe.png";
 import ddCrocTree from "$lib/images/Christmas2026/DD_Croc_Tree.png";
 
+import mmmLSN from "$lib/audio/Christmas2025/Mini_Little_Saint_Nick.mp3";
+import termiteSmile from "$lib/images/Christmas2024/YouHaveTermitesInYourSmile.webp";
+
 import "$lib/typeDefs";
 
 /** @type {string[]} */
 export const christmas2026Topics = [
-    // EVERYONE ELSE!
     "🎵sloraC🎶", // I sang Christmas carols backwards.  You guess what they are!
-    // "Who Roasts the Beast", // I give you a Holiday food, you give me its country of origin. The title is a great pun because THE WHOs roast the beast.
     "Uwah~! So Christmas!", // Anime with a Christmas episode!
-    "All I want for Christmas", // Things our friends said "I want" to in chat
+    // "All I want for Christmas", // Things our friends said "I want" to in chat
     "Christmas Icons", // The most iconic part of a Christmas character. You name who they are!
     "Splendoronyms", // A list of iconic Christmas themed oronyms
     "Dark Decorations", // Describe the silhouette of the ornament
+    "Holiday Potpourri", // A collection of various holiday-themed questions
 ];
 
 /**
  * @type {{questionProps: ScreenData, answerProps: ScreenData}[]}
  */
 export const christmas2026Cards = [
+    /////////////////////////////////////
+    // #endregion                      //
+    // #region 🎵sloraC🎶 (Easy Mode) //
+    /////////////////////////////////////
+    // {
+    //     questionProps: {
+    //         headerText: "Name the tune I tried to sing in reverse!",
+    //         audioSrc: sWWYAMC,
+    //     },
+    //     answerProps: {
+    //         headerText: "We Wish You a Merry Christmas",
+    //         audioSrc: rWWYAMC,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Name the tune I tried to sing in reverse!",
+    //         audioSrc: sIHABC,
+    //     },
+    //     answerProps: {
+    //         headerText: "I'll Have a Blue Christmas",
+    //         audioSrc: rIHABC,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Name the tune I tried to sing in reverse!",
+    //         audioSrc: sSCICTT,
+    //     },
+    //     answerProps: {
+    //         headerText: "Santa Clause is Coming to Town",
+    //         audioSrc: rSCICTT,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Name the tune I tried to sing in reverse!",
+    //         audioSrc: sCDBL,
+    //     },
+    //     answerProps: {
+    //         headerText: "Christmas Don't Be Late (The Chipmunk Song)",
+    //         audioSrc: rCDBL,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Name the tune I tried to sing in reverse!",
+    //         audioSrc: sDYWBAS,
+    //     },
+    //     answerProps: {
+    //         headerText: "Do You Want to Build a Snowman?",
+    //         audioSrc: rDYWBAS,
+    //     },
+    // },
     ///////////////////////////////
     // #endregion                //
     // #region 🎵sloraC🎶       //
     ///////////////////////////////
     {
         questionProps: {
-            headerText: "Name that tune!",
+            headerText: "Name the tune I tried to sing in reverse!",
+            audioSrc: sWWYAMC,
+        },
+        answerProps: {
+            headerText: "We Wish You a Merry Christmas",
             audioSrc: rWWYAMC,
         },
-        answerProps: {
-            headerText: "We wish you a merry christmas",
-            videoSrc:
-                "https://www.youtube.com/embed/TTfYZyp2uE8?si=O619Wa2evWMGSqMS",
-        },
     },
     {
         questionProps: {
-            headerText: "Name that tune!",
-            audioSrc: rDYWBAS,
-        },
-        answerProps: {
-            headerText: "Do you want to build a snowman",
-            videoSrc:
-                "https://www.youtube.com/embed/TeQ_TTyLGMs?si=5bJ0VK9lsWCjQE2V",
-            startTime: 9,
-        },
-    },
-    {
-        questionProps: {
-            headerText: "Name that tune!",
-            audioSrc: rCDBL,
-        },
-        answerProps: {
-            headerText: "Christmas Don't Be Late (The Chipmunk Song)",
-            videoSrc:
-                "https://www.youtube.com/embed/np2ZapISRzM?si=k-0ykhmQ7j73CtGD",
-            startTime: 19,
-        },
-    },
-    {
-        questionProps: {
-            headerText: "Name that tune!",
-            audioSrc: rIHABC,
+            headerText: "Name the tune I tried to sing in reverse!",
+            audioSrc: sIHABC,
         },
         answerProps: {
             headerText: "I'll Have a Blue Christmas",
-            videoSrc:
-                "https://www.youtube.com/embed/YJIDB7sOXAQ?si=sU1EhAIeuiOVW3j-",
-            startTime: 1,
+            audioSrc: rIHABC,
         },
     },
     {
         questionProps: {
-            headerText: "Name that tune!",
-            audioSrc: rKK,
+            headerText: "Name the tune I tried to sing in reverse!",
+            audioSrc: sSCICTT,
         },
         answerProps: {
-            headerText: "Kad Katan (The Little Jug)",
-            videoSrc:
-                "https://www.youtube.com/embed/otAgv0S7Sec?si=baNoxvKGl9f0_Wxk",
-            startTime: 120,
+            headerText: "Santa Clause is Coming to Town",
+            audioSrc: rSCICTT,
+        },
+    },
+    {
+        questionProps: {
+            headerText: "Name the tune I tried to sing in reverse!",
+            audioSrc: sCDBL,
+        },
+        answerProps: {
+            headerText: "Christmas Don't Be Late (The Chipmunk Song)",
+            audioSrc: rCDBL,
+        },
+    },
+    {
+        questionProps: {
+            headerText: "Name the tune I tried to sing in reverse!",
+            audioSrc: sDYWBAS,
+        },
+        answerProps: {
+            headerText: "Do You Want to Build a Snowman?",
+            audioSrc: rDYWBAS,
         },
     },
 
@@ -134,7 +185,7 @@ export const christmas2026Cards = [
                 "Episode 11: We wish you a metal Christmas! (technically a standalone Christmas special, but the 11th episode of the series released)",
             videoSrc:
                 "https://www.youtube.com/embed/emDp6TS5p-o?si=jfagkw8ziUIaHgnJ",
-            startTime: 102,
+            startTime: 103,
         },
     },
     {
@@ -219,70 +270,70 @@ export const christmas2026Cards = [
             startTime: 12,
         },
     },
-    //////////////////////////////////////
-    // #endregion                       //
-    // #region All I want for Christmas //
-    //////////////////////////////////////
-    {
-        questionProps: {
-            headerText: "Which Trash Gang Member said the following:",
-            bodyText:
-                "Y'all I wanted to read Anna Karenina because I've seen a lot of people say it's their favorite book but I've been listening a detailed description of some peasants mowing grass for 45 minutes.",
-        },
-        answerProps: {
-            headerText: "Zuzu!",
-            imageSrc: iwZ,
-        },
-    },
-    {
-        questionProps: {
-            headerText: "Which Trash Gang Member said the following:",
-            bodyText: "I want combat. The house is meaningless to me.",
-        },
-        answerProps: {
-            headerText: "Ghost!",
-            bodyText: "Talking about additions to Love and Deepspace",
-            imageSrc: iwG,
-        },
-    },
-    {
-        questionProps: {
-            headerText: "Which Trash Gang Member said the following:",
-            bodyText: "I want to get murdered with my friends",
-        },
-        answerProps: {
-            headerText: "Tanya!",
-            bodyText: 'In response to playing the "Scream 7" quest in Discord',
-            imageSrc: iwT,
-        },
-    },
-    {
-        questionProps: {
-            headerText: "Which Trash Gang Member said the following:",
-            bodyText: "no I want to give Stuart a crisis",
-        },
-        answerProps: {
-            headerText: "Melinda!",
-            bodyText: "In response to how weird Stuart Little is",
-            imageSrc: iwM,
-        },
-    },
-    {
-        questionProps: {
-            headerText: "Which Trash Gang Member said the following:",
-            bodyText:
-                "I want to get splashed with the water and see if I can eat when the chairs are shaking 😂",
-        },
-        answerProps: {
-            headerText: "Daniel!",
-            bodyText: "In response to the 4DX showing of Zootopia 2",
-            imageSrc: iwD,
-        },
-    },
-    /////////////////////////////////////
-    // #endregion                      //
+    // //////////////////////////////////////
+    // // #endregion                       //
+    // // #region All I want for Christmas //
+    // //////////////////////////////////////
+    // {
+    //     questionProps: {
+    //         headerText: "Which Trash Gang Member said the following:",
+    //         bodyText:
+    //             "Y'all I wanted to read Anna Karenina because I've seen a lot of people say it's their favorite book but I've been listening a detailed description of some peasants mowing grass for 45 minutes.",
+    //     },
+    //     answerProps: {
+    //         headerText: "Zuzu!",
+    //         imageSrc: iwZ,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Which Trash Gang Member said the following:",
+    //         bodyText: "I want combat. The house is meaningless to me.",
+    //     },
+    //     answerProps: {
+    //         headerText: "Ghost!",
+    //         bodyText: "Talking about additions to Love and Deepspace",
+    //         imageSrc: iwG,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Which Trash Gang Member said the following:",
+    //         bodyText: "I want to get murdered with my friends",
+    //     },
+    //     answerProps: {
+    //         headerText: "Tanya!",
+    //         bodyText: 'In response to playing the "Scream 7" quest in Discord',
+    //         imageSrc: iwT,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Which Trash Gang Member said the following:",
+    //         bodyText: "no I want to give Stuart a crisis",
+    //     },
+    //     answerProps: {
+    //         headerText: "Melinda!",
+    //         bodyText: "In response to how weird Stuart Little is",
+    //         imageSrc: iwM,
+    //     },
+    // },
+    // {
+    //     questionProps: {
+    //         headerText: "Which Trash Gang Member said the following:",
+    //         bodyText:
+    //             "I want to get splashed with the water and see if I can eat when the chairs are shaking 😂",
+    //     },
+    //     answerProps: {
+    //         headerText: "Daniel!",
+    //         bodyText: "In response to the 4DX showing of Zootopia 2",
+    //         imageSrc: iwD,
+    //     },
+    // },
+    /////////////////////////////
+    // #endregion              //
     // #region Christmas Icons //
-    /////////////////////////////////////
+    /////////////////////////////
     {
         questionProps: {
             headerText: "Who has this iconic heart?",
@@ -403,7 +454,6 @@ export const christmas2026Cards = [
             startTime: 111,
         },
     },
-
     /////////////////////////////////
     // #endregion                  //
     // #region Dark Decorations //
@@ -460,6 +510,73 @@ export const christmas2026Cards = [
             headerText: "Shriveled Santa",
             imageSrc:
                 "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdcNHAh5WPSItepNjoXhHVMtoZI5Eltzc63Is6bWIw4YkyD5sUIFQFsK8&s=10",
+        },
+    },
+    ///////////////////////////////
+    // #endregion                //
+    // #region Holiday Potpourri //
+    ///////////////////////////////
+    {
+        questionProps: {
+            headerText:
+                "Which holiday movie was the most streamed movie of 2025?",
+            imageSrc: "https://i.imgur.com/hkZPVYS.jpg",
+        },
+        answerProps: {
+            headerText: "Home Alone! (1990)",
+            imageSrc:
+                "https://www.nielsen.com/wp-content/uploads/sites/2/2025/12/867-holiday-movies-article-graphics-v4-2.png?resize=1024,576",
+        },
+    },
+    {
+        questionProps: {
+            headerText: "What movie are they reviewing?",
+            imageSrc: "https://i.imgur.com/iuLNwFU.png",
+        },
+        answerProps: {
+            headerText: "Home Alone! (1990)",
+            imageSrc: "https://i.imgur.com/ZRUn00M.png",
+        },
+    },
+    {
+        questionProps: {
+            headerText: "Solve the Riddle",
+            bodyText:
+                "“There is no armor I can't crack!” is this warrior's dictum. You prep a target from the sack, gifting it's next victim. The more its fed, the more you feast: Kernels, not of wisdom",
+        },
+        answerProps: {
+            headerText: "A Nutcracker",
+            imageSrc:
+                "https://media0.giphy.com/media/M6IEvYZGDQs1sPEBnV/200w.gif?cid=6c09b952c4eouqxh3x93opac9hl1d9v2zn0czb8afjqo9o78&ep=v1_gifs_search&rid=200w.gif&ct=g",
+        },
+    },
+    {
+        questionProps: {
+            headerText:
+                "What is the only day of the week that Hanukkah cannot begin on?",
+            imageSrc:
+                "https://i.etsystatic.com/9684337/r/il/fff768/1355220504/il_1080xN.1355220504_898c.jpg",
+        },
+        answerProps: {
+            headerText: "Tuesday",
+            bodyText:
+                "Hanukkah starts on the 25th day of Kislev in the Hebrew calendar.  Hanukkah can't fall on a Tuesday due to the way the Hebrew calendar's months adjust each year to the solar and lunar cycles the calendar is based on.",
+            imageSrc:
+                "https://www.101planners.com/wp-content/uploads/2021/08/Jewish-Months-color.webp",
+        },
+    },
+    {
+        questionProps: {
+            headerText: "Name The Lyrics",
+            imageSrc: termiteSmile,
+        },
+        answerProps: {
+            headerText: "You have termites in your smile",
+            bodyText:
+                "Christmas Fun Fact: The singer of this song was also the voice of Tony the Tiger",
+            videoSrc:
+                "https://www.youtube.com/embed/3Hj3U18FHgQ?si=gFrobeNFI6B2xLrP",
+            startTime: 62,
         },
     },
     ////////////////
